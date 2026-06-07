@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="backdrop" id="backdrop"></div>
+
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <span class="app-brand">&#9776; TaskFlow</span>
+        <button class="close-btn" id="closeSidebar">&times;</button>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-group">
+          <span class="nav-group-title">Primary</span>
+          <ul>
+            <li class="active" data-list="all">
+              <span class="nav-icon">&#8962;</span> <span>All Tasks</span>
+              <span class="badge" id="badge-all">0</span>
+            </li>
+            <li data-list="logbook">
+              <span class="nav-icon">&#128221;</span> <span>Task Logbook</span>
+              <span class="badge" id="badge-logbook">0</span>
+            </li>
+          </ul>
+        </div>
+        <div class="nav-group">
+          <span class="nav-group-title">Task Lists</span>
+          <ul>
+            <li data-list="work">
+              <span class="dot dot-work"></span> <span>Work</span>
+              <span class="badge" id="badge-work">0</span>
+            </li>
+            <li data-list="home">
+              <span class="dot dot-home"></span> <span>Home</span>
+              <span class="badge" id="badge-home">0</span>
+            </li>
+            <li data-list="shopping">
+              <span class="dot dot-shopping"></span> <span>Shopping</span>
+              <span class="badge" id="badge-shopping">0</span>
+            </li>
+            <li data-list="routine">
+              <span class="dot dot-routine"></span> <span>Routine</span>
+              <span class="badge" id="badge-routine">0</span>
+            </li>
+          </ul>
+        </div>
+        <div class="nav-group">
+          <span class="nav-group-title">Other</span>
+          <ul>
+            <li data-list="trash">
+              <span class="nav-icon">&#128465;</span> <span>Trash</span>
+              <span class="badge" id="badge-trash">0</span>
+            </li>
+          </ul>
+        </div>
+      </nav>
+      <div class="sidebar-footer">
+        <button class="theme-btn" id="themeToggle">&#9790; Dark Mode</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="hamburger" id="hamburger">&#9776;</button>
+        <h1 id="listTitle">All Tasks</h1>
+        <span class="task-count" id="taskCount">0 tasks</span>
+      </header>
+
+      <div class="input-area">
+        <input type="text" id="taskInput" placeholder="Task name..." />
+        <div class="input-meta">
+          <select id="prioritySelect">
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+            <option value="low">Low</option>
+          </select>
+          <input type="date" id="dueDateInput" />
+          <button id="addBtn">+ Add</button>
+        </div>
+      </div>
+
+      <ul class="task-list" id="taskList"></ul>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
